@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Contact Me</title>
+
+<link rel="stylesheet" href="contact.css">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<style>
+    /* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+/* SECTION */
+.contact{
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.title{
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.subtitle{
+    margin-bottom: 50px;
+    color: #ccc;
+}
+
+/* CONTAINER */
+.contact-container{
+    display: flex;
+    gap: 40px;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+/* LEFT */
+.contact-info{
+    flex: 1;
+    text-align: left;
+}
+
+.contact-info h2{
+    margin-bottom: 20px;
+}
+
+.contact-info p{
+    margin: 10px 0;
+    font-size: 16px;
+}
+
+.contact-info i{
+    margin-right: 10px;
+    color: #38bdf8;
+}
+
+.contact-info a{
+    color: white;
+    text-decoration: none;
+}
+
+/* SOCIAL */
+.social{
+    margin-top: 20px;
+}
+
+.social a{
+    font-size: 22px;
+    margin-right: 15px;
+    color: white;
+    transition: 0.3s;
+}
+
+.social a:hover{
+    color: #38bdf8;
+}
+
+/* RIGHT FORM */
+.contact-form{
+    flex: 1;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    margin: 10px 0;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+}
+
+.contact-form button{
+    padding: 12px 25px;
+    border: none;
+    background: #38bdf8;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form button:hover{
+    background: #0ea5e9;
+}
+
+/* MAP */
+.map{
+    margin-top: 50px;
+}
+
+.map iframe{
+    width: 100%;
+    height: 250px;
+    border-radius: 15px;
+    border: none;
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px){
+
+    .contact-container{
+        flex-direction: column;
+    }
+
+    .title{
+        font-size: 28px;
+    }
+
+}
+</style>
+<body>
+
+<section class="contact">
+
+    <h1 class="title">Contact Me</h1>
+    <p class="subtitle">Let's connect for work or collaboration 💬</p>
+
+    <div class="contact-container">
+
+        <!-- LEFT INFO -->
+        <div class="contact-info">
+
+            <h2>Get In Touch</h2>
+
+            <p><i class="fa-solid fa-user"></i> Sakshi Kolekar</p>
+
+            <p>
+                <i class="fa-solid fa-envelope"></i> 
+                <a href="mailto:sakshi@email.com">sakshi@email.com</a>
+            </p>
+
+            <p>
+                <i class="fa-solid fa-phone"></i> 
+                <a href="tel:+911122334455">+91 1122334455</a>
+            </p>
+
+            <p><i class="fa-solid fa-location-dot"></i>Ichakarnji, India</p>
+
+            <!-- SOCIAL -->
+            <div class="social">
+                <a href="https://github.com/sakshikolekar2124"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/sakshi-kolekar-54b378266?utm_source=share_via&utm_content=profile&utm_medium=member_android"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+
+        </div>
+
+        <!-- RIGHT FORM -->
+        <div class="contact-form">
+
+            <form>
+                <input type="text" placeholder="Your Name" required>
+
+                <input type="email" placeholder="Your Email" required>
+
+                <textarea rows="5" placeholder="Your Message" required></textarea>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+        </div>
+
+    </div>
+
+    <!-- MAP -->
+   <div class="map">
+    <iframe 
+    src="https://www.google.com/maps?q=Ichalkaranji&output=embed">
+    </iframe>
+</div>
+
+</section>
+
+</body>
+</html>

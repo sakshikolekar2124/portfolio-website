@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Design Tools</title>
+
+<link rel="stylesheet" href="design_tool.css">
+
+<!-- AOS Animation -->
+<link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
+</head>
+<style>
+    /* RESET */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+/* SECTION */
+.design{
+    padding: 80px 10%;
+    text-align: center;
+}
+
+/* TITLE */
+.title{
+    font-size: 40px;
+    margin-bottom: 50px;
+    font-weight: bold;
+}
+
+/* GRID */
+.tools{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 30px;
+}
+
+/* CARD */
+.card{
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 20px;
+    padding: 30px;
+    transition: 0.4s;
+    backdrop-filter: blur(10px);
+}
+
+.card:hover{
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.4);
+}
+
+/* IMAGE */
+.card img{
+    width: 70px;
+    margin-bottom: 20px;
+}
+
+/* TEXT */
+.card h3{
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.card p{
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* LINK REMOVE */
+.card a{
+    text-decoration: none;
+    color: white;
+}
+
+
+@media (max-width: 768px){
+
+    .design{
+        padding: 50px 20px;
+    }
+
+    .title{
+        font-size: 28px;
+    }
+
+    .tools{
+        grid-template-columns: 1fr;   /* 1 card per row */
+        gap: 20px;
+    }
+
+    .card{
+        padding: 20px;
+    }
+
+    .card img{
+        width: 60px;
+    }
+
+    .card h3{
+        font-size: 18px;
+    }
+
+    .card p{
+        font-size: 13px;
+    }
+}
+</style>
+<body>
+
+<section class="design">
+
+    <h1 class="title">My Design Tools</h1>
+
+    <div class="tools">
+
+        <!-- VS CODE -->
+        <div class="card" data-aos="zoom-in">
+            <a href="https://code.visualstudio.com/" target="_blank">
+                <img src="https://cdn-icons-png.flaticon.com/512/906/906324.png">
+                <h3>VS Code</h3>
+                <p>Code editor for web development</p>
+            </a>
+        </div>
+
+        <!-- GITHUB -->
+        <div class="card" data-aos="zoom-in" data-aos-delay="100">
+            <a href="https://github.com/" target="_blank">
+            <img src="https://i.pinimg.com/736x/cb/b9/93/cbb993a9f7929507d21f41155e0d374c.jpg" height="100px" width="100px">
+                <h3>GitHub</h3>
+                <p>Version control & hosting</p>
+            </a>
+        </div>
+
+        <!-- BOOTSTRAP -->
+        <div class="card" data-aos="zoom-in" data-aos-delay="200">
+            <a href="https://getbootstrap.com/" target="_blank">
+            <img src="https://i.pinimg.com/736x/c1/78/5d/c1785d50a929254419fa4aad0560b058.jpg" height="100px" width="100px">
+                <h3>Bootstrap</h3>
+                <p>Responsive UI framework</p>
+            </a>
+        </div>
+
+        <!-- AOS -->
+        <div class="card" data-aos="zoom-in" data-aos-delay="300">
+            <a href="https://michalsnik.github.io/aos/" target="_blank">
+            <img src="https://www.bypeople.com/wp-content/uploads/2016/06/animate-on-scroll-library.jpg" height="100px" width="100px">
+                <h3>AOS</h3>
+                <p>Scroll animation library</p>
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+AOS.init();
+</script>
+
+</body>
+</html>
